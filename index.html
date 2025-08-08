@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter</title>
+  <!-- css files -->
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="py-10">
+  <h1 class="mb-10 text-center text-3xl font-extrabold text-red-500">Barselona Futbolchilari</h1>
+
+  <div class="flex justify-center mb-6">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search player..."
+      class="input input-bordered w-full max-w-md"
+    />
+  </div>
+
+  <div class="flex items-center justify-center gap-4 mb-10">
+    <button class="btn btn-outline btn-primary btn-active" data-position="">Barchasi</button>
+    <button class="btn btn-outline btn-primary" data-position="Forward">Forward</button>
+    <button class="btn btn-outline btn-primary" data-position="Midfielder">Midfielder</button>
+    <button class="btn btn-outline btn-primary" data-position="Defender">Defender</button>
+    <button class="btn btn-outline btn-primary" data-position="Goalkeeper">Goalkeeper</button>
+  </div>
+  
+
+  <ul class="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-4 w-full max-w-[1000px] mx-auto px-4">
+    <!-- <li class="card bg-base-100 shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title">Card title!</h2>
+        <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </li> -->
+   
+  </ul>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
